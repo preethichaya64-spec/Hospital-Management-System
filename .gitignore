@@ -1,0 +1,23 @@
+
+# Eclipse generated files
+bin/
+.metadata/
+
+# Java compiled files
+*.class
+
+# Sensitive credentials
+.env
+.env.*
+secrets.properties
+config.properties
+
+# IDE temporary files
+.settings/
+
+# Build files
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
